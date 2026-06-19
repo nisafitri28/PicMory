@@ -1,0 +1,17 @@
+{
+  "name": "PicMory Studio",
+  "short_name": "PicMory",
+  "description": "Studio photobox digital dengan langganan frame premium, album JPG, dan layanan cetak foto.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8f6f4",
+  "theme_color": "#17151d",
+  "icons": [
+    {
+      "src": "assets/picmory_logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

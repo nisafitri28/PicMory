@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#17151d" />
+  <meta name="description" content="PicMory Studio untuk membuat photostrip, polaroid, dan kolase foto dengan koleksi frame premium." />
+  <title>PicMory Studio • Premium Membership v5</title>
+  <meta name="picmory-build" content="premium-membership-v5" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="assets/picmory_logo.png" />
+  <link rel="stylesheet" href="styles.css?v=7.0" />
+</head>
+<body>
+  <div id="app"></div>
+  <div id="toast-root" aria-live="polite"></div>
+  <input id="hidden-gallery-input" type="file" accept="image/*" multiple hidden />
+  <input id="hidden-proof-input" type="file" accept="image/*,.pdf" hidden />
+  <script>
+    // Versi v5 tidak memakai service worker agar perubahan desain premium selalu dimuat terbaru.
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(items => items.forEach(item => item.unregister())).catch(() => {});
+    }
+    if ('caches' in window) {
+      caches.keys().then(keys => Promise.all(keys.map(key => caches.delete(key)))).catch(() => {});
+    }
+  </script>
+  <script src="app.js?v=7.0"></script>
+</body>
+</html>

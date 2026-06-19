@@ -1,0 +1,21 @@
+PICMORY STUDIO PREMIUM V5
+
+1. Ekstrak semua isi ZIP.
+2. Jalankan JALANKAN_DI_WINDOWS.bat.
+3. Jangan tutup jendela server.
+4. Browser akan membuka halaman Premium pada:
+   http://127.0.0.1:5518/?preview=premium-v5
+
+UNTUK MELIHAT FITUR:
+- Pilih paket Bulanan atau Tahunan.
+- Klik Lanjutkan.
+- Pilih metode pembayaran.
+- Klik Bayar dan aktifkan.
+- Buka Koleksi Frame lalu pilih kategori Premium.
+- Buka Profil untuk melihat status langganan.
+
+CATATAN:
+Pembayaran masih simulasi prototipe dan tidak memotong saldo.
+
+ALTERNATIF TANPA SERVER:
+Klik dua kali BUKA_TANPA_SERVER.html.
